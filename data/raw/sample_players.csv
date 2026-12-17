@@ -1,0 +1,11 @@
+full_name,age,nationality,current_club,league,position,preferred_foot,market_value_eur,minutes_played,goals,assists,xg,xag,pass_completion_pct,progressive_passes,progressive_carries,key_passes,tackles,interceptions,recoveries,saves,save_pct,clean_sheets
+Marco Valenti,21,Italy,Bologna,Serie A,CM,Right,12000000.0,2160,4.0,7.0,3.5,6.1,88.5,140.0,72.0,44.0,52.0,34.0,148.0,,,
+Lucas Moreau,22,France,Lille,Ligue 1,CM,Left,14500000.0,1980,3.0,5.0,2.8,4.9,86.0,115.0,85.0,35.0,64.0,40.0,165.0,,,
+Javi Ortega,26,Spain,Real Betis,La Liga,DM,Right,22000000.0,2520,1.0,3.0,1.2,2.9,91.2,165.0,40.0,22.0,70.0,48.0,190.0,,,
+Tomás Silva,19,Portugal,Braga,Primeira Liga,CM,Right,,270,2.0,1.0,0.9,0.6,82.0,18.0,10.0,6.0,7.0,4.0,15.0,,,
+Matteo Rinaldi,23,Italy,Torino,Serie A,CB,Left,14000000.0,2430,2.0,1.0,1.8,0.7,89.0,110.0,38.0,10.0,55.0,46.0,170.0,,,
+Jan Kowalski,25,Poland,Freiburg,Bundesliga,CB,Right,9000000.0,2250,1.0,0.0,1.1,0.2,83.4,62.0,18.0,4.0,68.0,52.0,185.0,,,
+Karim Benali,22,Morocco,Lens,Ligue 1,ST,Right,16000000.0,2070,15.0,4.0,13.8,3.5,76.5,35.0,58.0,26.0,14.0,7.0,52.0,,,
+Nico Lindholm,20,Denmark,Bologna,Serie A,LW,Right,11000000.0,1800,9.0,8.0,7.9,6.8,80.1,58.0,95.0,42.0,20.0,11.0,68.0,,,
+Lorenzo Conti,24,Italy,Empoli,Serie A,GK,Right,8000000.0,2700,,,,,78.0,,,,,,,98.0,76.5,11.0
+Hugo Vermeulen,27,Belgium,Genk,Pro League,GK,Left,6500000.0,2520,,,,,84.5,,,,,,,82.0,73.0,9.0

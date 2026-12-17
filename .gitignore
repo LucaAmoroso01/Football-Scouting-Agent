@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+*.egg-info/
+data/scouting.db
+data/raw/*.csv
+!data/raw/sample_players.csv

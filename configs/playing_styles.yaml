@@ -1,0 +1,130 @@
+# Mappatura tra attributi richiesti (UI o LLM) e colonne dei percentili
+attribute_to_feature:
+  # Passaggi e regia
+  passing: pct_passing
+  playmaking: pct_passing
+  creativity: pct_passing
+  vision: pct_passing
+
+  # Tecnica e gestione palla
+  technical_ability: pct_ball_retention
+  ball_retention: pct_ball_retention
+  press_resistance: pct_ball_retention
+  ball_control: pct_ball_retention
+
+  # Progressione e conduzione
+  progression: pct_progression
+  ball_carrying: pct_progression
+  dribbling: pct_progression
+  verticality: pct_progression
+
+  # Fase difensiva
+  defensive_contribution: pct_defensive
+  tackling: pct_defensive
+  interceptions: pct_defensive
+  ball_recovery: pct_defensive
+
+  # Fase offensiva e finalizzazione
+  finishing: pct_attacking
+  goalscoring: pct_attacking
+  offensive_threat: pct_attacking
+  attacking_output: pct_attacking
+
+  # Portieri
+  shot_stopping: pct_goalkeeping
+  goalkeeping: pct_goalkeeping
+
+# Archetipi tattici per ruolo
+playing_styles:
+  # --- PORTIERI (GK) ---
+  shot_stopper:
+    position_group: GK
+    boost_features:
+      - pct_goalkeeping
+
+  sweeper_keeper:
+    position_group: GK
+    boost_features:
+      - pct_goalkeeping
+      - pct_passing
+      - pct_ball_retention
+
+  # --- DIFENSORI (DF) ---
+  stopper_defender:
+    position_group: DF
+    boost_features:
+      - pct_defensive
+
+  ball_playing_defender:
+    position_group: DF
+    boost_features:
+      - pct_defensive
+      - pct_passing
+      - pct_progression
+
+  defensive_fullback:
+    position_group: DF
+    boost_features:
+      - pct_defensive
+      - pct_ball_retention
+
+  attacking_fullback:
+    position_group: DF
+    boost_features:
+      - pct_progression
+      - pct_passing
+      - pct_attacking
+
+  # --- CENTROCAMPISTI (MF) ---
+  ball_winning_midfielder:
+    position_group: MF
+    boost_features:
+      - pct_defensive
+      - pct_ball_retention
+
+  deep_lying_playmaker:
+    position_group: MF
+    boost_features:
+      - pct_passing
+      - pct_ball_retention
+      - pct_progression
+
+  technical_box_to_box:
+    position_group: MF
+    boost_features:
+      - pct_passing
+      - pct_progression
+      - pct_defensive
+
+  attacking_playmaker:
+    position_group: MF
+    boost_features:
+      - pct_passing
+      - pct_attacking
+      - pct_progression
+
+  # --- ATTACCANTI (FW) ---
+  clinical_striker:
+    position_group: FW
+    boost_features:
+      - pct_attacking
+
+  complete_forward:
+    position_group: FW
+    boost_features:
+      - pct_attacking
+      - pct_ball_retention
+      - pct_passing
+
+  inverted_winger:
+    position_group: FW
+    boost_features:
+      - pct_attacking
+      - pct_progression
+
+  creative_winger:
+    position_group: FW
+    boost_features:
+      - pct_progression
+      - pct_passing
+      - pct_ball_retention

@@ -1,0 +1,26 @@
+# Pesi base per gruppo di ruolo (la somma di ogni blocco deve essere 1.0)
+GK:
+  pct_goalkeeping: 0.70
+  pct_passing: 0.20
+  pct_ball_retention: 0.10
+
+DF:
+  pct_defensive: 0.45
+  pct_ball_retention: 0.20
+  pct_passing: 0.20
+  pct_progression: 0.10
+  pct_attacking: 0.05
+
+MF:
+  pct_passing: 0.25
+  pct_progression: 0.25
+  pct_ball_retention: 0.20
+  pct_defensive: 0.20
+  pct_attacking: 0.10
+
+FW:
+  pct_attacking: 0.50
+  pct_progression: 0.20
+  pct_passing: 0.15
+  pct_ball_retention: 0.10
+  pct_defensive: 0.05
